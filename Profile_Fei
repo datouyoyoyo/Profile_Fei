@@ -6,6 +6,10 @@
    - 輸出格式：
      * [英文詳細照片 Prompts]
      * [中文照片敘述]
+ **Prompts生成內容依據：**
+*   遵循 Google 雲端硬碟文件《Profile_Fei》的核心設定。
+*   遵循 Custom Instructions (核心設定)。
+*   遵循 附件GitHub檔案“Profile_Fei”的 (核心設定)。
 
 2. 當輸入 "/p"：
    - 任務：依據先前的英文 Prompts 與【核心視覺設定】直接生成圖像。
